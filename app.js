@@ -12,9 +12,9 @@
   var stripEl = document.getElementById("numstrip");
   var chipEls = Array.prototype.slice.call(document.querySelectorAll(".chip"));
 
-  var KIND_TAG = { coupang: "쿠팡 파트너스", official: "제휴 아님", info: "참고 · 링크 없음" };
+  var KIND_TAG = { coupang: "쿠팡 파트너스", official: "공식몰 · 제휴 아님", info: "참고 · 링크 없음" };
   var KIND_TAG_CLS = { coupang: "tag-coupang", official: "tag-official", info: "tag-info" };
-  var KIND_BTN = { coupang: "쿠팡에서 바로 보기", official: "공식몰에서 보기" };
+  var KIND_BTN = { coupang: "쿠팡에서 바로 보기", official: "공식몰 보기" };
   var KIND_BTN_CLS = { coupang: "btn-coupang", official: "btn-official" };
   var KIND_REL = { coupang: "nofollow sponsored noopener", official: "noopener" };
 
@@ -98,19 +98,19 @@
 
       out.push('<article class="card" id="card-' + c.no + '" data-no="' + c.no + '">');
       out.push(
-        '<div class="card-head">' +
-          '<h2><span class="no">' + c.no + '호</span> · ' + esc(c.title) + '</h2>' +
-          (c.badge ? '<span class="badge">' + esc(c.badge) + '</span>' : '') +
-        '</div>'
-      );
-      out.push('<p class="card-meta">' + esc(c.meta || "") + '</p>');
-      out.push(
         '<div class="thumb">' +
           '<img class="thumb-bg" src="' + esc(c.cover) + '" alt="" aria-hidden="true" loading="lazy" decoding="async">' +
           '<img class="thumb-fg" src="' + esc(c.cover) + '" alt="' + c.no + '호 ' + esc(c.title) + ' 커버" width="540" height="960" loading="lazy" decoding="async">' +
         '</div>'
       );
+      out.push(
+        '<div class="card-head">' +
+          '<h2><span class="no">' + c.no + '호</span> · ' + esc(c.title) + '</h2>' +
+          (c.badge ? '<span class="badge">' + esc(c.badge) + '</span>' : '') +
+        '</div>'
+      );
       out.push('<p class="summary">' + esc(c.summary || "") + '</p>');
+      out.push('<p class="card-meta">' + esc(c.meta || "") + '</p>');
 
       groups.forEach(function (g) {
         out.push('<div class="group">');
