@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>디지픽 생활템 · 쇼츠 상품 바로가기 (1호~10호)</title>
+  <meta name="description" content="유튜브 쇼츠 '디지픽 생활템' 1호~10호에서 다룬 상품의 정확한 가격과 구매 링크를 번호로 바로 찾아보세요. 쿠팡 파트너스 링크가 포함되어 있습니다.">
+  <meta name="theme-color" content="#08080a">
+  <link rel="canonical" href="https://ljy23352-wq.github.io/dg-pick-links/">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph (카카오톡·스레드 공유 미리보기) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="디지픽 생활템">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="디지픽 생활템 · 쇼츠 상품 바로가기">
+  <meta property="og:description" content="쇼츠에서 본 제품, 번호로 바로 찾으세요. 1호~10호 정확한 원 단위 가격과 구매 링크 모음.">
+  <meta property="og:url" content="https://ljy23352-wq.github.io/dg-pick-links/">
+  <meta property="og:image" content="https://ljy23352-wq.github.io/dg-pick-links/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="디지픽 생활템 쇼츠 상품 바로가기">
+
+  <!-- Twitter / X 카드 -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="디지픽 생활템 · 쇼츠 상품 바로가기">
+  <meta name="twitter:description" content="쇼츠에서 본 제품, 번호로 바로 찾으세요. 1호~10호 가격·구매 링크 모음.">
+  <meta name="twitter:image" content="https://ljy23352-wq.github.io/dg-pick-links/images/og.jpg">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="brand-row"><span class="bar" aria-hidden="true"></span>DG PICK · DIGIPICK LIFE ITEMS</div>
+      <h1>디지픽 생활템</h1>
+      <p class="tagline">유튜브 쇼츠에서 본 제품, 번호로 바로 찾으세요</p>
+      <p class="tagline-sub">1호~10호 · 정확한 원 단위 가격과 구매 링크 모음</p>
+    </header>
+
+    <aside class="notice" role="note" aria-label="쿠팡 파트너스 고지">
+      <strong>쿠팡 파트너스 고지</strong>
+      <p>이 페이지의 쿠팡 파트너스 링크를 통해 구매가 이루어지면 일정액의 수수료를 제공받을 수 있습니다. 제휴 링크가 없는 항목은 공식몰·정보 안내(제휴 아님)입니다.</p>
+    </aside>
+
+    <div class="sticky-bar">
+      <div class="search-row">
+        <input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off"
+               placeholder="번호·키워드 검색 (예: 5호, 안경, 매트)" aria-label="번호 또는 키워드로 검색">
+        <button type="button" class="clear" id="clear" aria-label="검색어 지우기">✕</button>
+      </div>
+      <div class="chips" role="group" aria-label="링크 종류 필터">
+        <button type="button" class="chip" data-kind="all" aria-pressed="true">전체</button>
+        <button type="button" class="chip" data-kind="coupang" aria-pressed="false">쿠팡 제휴</button>
+        <button type="button" class="chip" data-kind="official" aria-pressed="false">공식몰</button>
+      </div>
+    </div>
+
+    <nav class="numstrip" id="numstrip" aria-label="회차 번호 바로가기"></nav>
+
+    <p class="count" id="count" aria-live="polite"></p>
+
+    <main id="cards"></main>
+
+    <footer>
+      <p class="foot-brand">© 디지픽 생활템</p>
+      <p>가격·재고는 변동될 수 있으니 링크에서 실시간 확인해 주세요.</p>
+      <p class="fine">이 페이지는 제품을 직접 사용한 후기가 아닌, 공개 판매 페이지·공식몰의 정보와 가격을 정리한 안내입니다. 제품 이미지와 쇼츠 장면은 AI 생성 연출 컷이며, 브랜드 로고·실존 인물을 포함하지 않습니다.<br>이 페이지는 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받을 수 있습니다.</p>
+    </footer>
+  </div>
+
+  <noscript>
+    <p style="max-width:480px;margin:0 auto;padding:16px;color:#a1a1aa;font-size:14px;">
+      상품 목록을 보려면 자바스크립트를 켜 주세요. 데이터는 <code>data/items.js</code>에 있습니다.
+    </p>
+  </noscript>
+
+  <script src="data/items.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
