@@ -12,9 +12,47 @@
    ===================================================================== */
 window.DGPICK_ITEMS = [
   {
+    no: 11,
+    title: "AI 회의록 녹음기 3종 비교",
+    badge: "11호 최신",
+    date: "2026.12.28",
+    meta: "2026.12.28 확인 기준 · 쿠팡 표시가",
+    summary: "239,000원 · 189,000원 · 119,200원 — 무료 전사 월 300·500·600분, 구독료까지 3종 비교",
+    cover: "images/11.webp",
+    keywords: ["AI녹음기", "AI회의록", "플라우드", "노트핀S", "WAVENOTE", "viaim", "노트킷", "회의록"],
+    groups: [
+      {
+        label: "영상 3종 · 쿠팡/공식몰 (제휴 아님)",
+        items: [
+          {
+            name: "플라우드 노트핀 S",
+            price: "239,000원",
+            note: "쿠팡 상품 페이지(제휴 아님) · 정가 319,000원 → 25% · 17.5g · 64GB · 최대 20시간 · 무료 전사 월 300분 · 통화 녹음 불가",
+            url: "https://www.coupang.com/vp/products/8599860954?vendorItemId=91942294087",
+            kind: "official"
+          },
+          {
+            name: "WAVENOTE 카드형 (WN-01)",
+            price: "189,000원",
+            note: "정가 229,000원 → 17% · 2.99mm · 29g · 최대 42시간 · 통화 녹음 · 무료 전사 월 500분(첫 12개월)",
+            url: "https://wavenote.ai/products/wave-note",
+            kind: "official"
+          },
+          {
+            name: "viaim 노트킷",
+            price: "119,200원",
+            note: "표시가 134,100원 → 11% · USB 8.5g · PC 회의 전용 · 무료 전사 월 600분 · 배터리 없음",
+            url: "https://store.viaim.ai/products/viaim-notekit",
+            kind: "official"
+          }
+        ]
+      }
+    ]
+  },
+  {
     no: 10,
     title: "AI 안경 3종 비교",
-    badge: "10호 최신",
+    badge: "10호",
     date: "2026.12.25",
     meta: "2026.12.25 확인 기준 · 국내 공식몰 표시가",
     summary: "650,000원~ · 1,099,000원 · 899,000원 — 화면 유무·무게·배터리·실시간 번역 설정까지 3종 비교",

@@ -1,6 +1,6 @@
 # 디지픽 생활템 · 쇼츠 상품 바로가기 (`dg-pick-links`)
 
-유튜브 채널 **디지픽 생활템** 쇼츠 1호~10호에서 다룬 상품의 가격과 구매 링크를 번호·키워드로 찾아볼 수 있는 공개 페이지입니다.
+유튜브 채널 **디지픽 생활템** 쇼츠 1호~11호에서 다룬 상품의 가격과 구매 링크를 번호·키워드로 찾아볼 수 있는 공개 페이지입니다.
 
 - 공개 주소: https://ljy23352-wq.github.io/dg-pick-links/
 - 저장소: https://github.com/ljy23352-wq/dg-pick-links
@@ -17,9 +17,9 @@
 | `images/og.jpg` | 공유 미리보기 이미지 (1200×630) |
 | `images/favicon.svg` | 사이트 아이콘 |
 
-## 새 회차(11호 …) 추가 방법
+## 새 회차(12호 …) 추가 방법
 
-1. `downloads/`의 쇼츠 커버 PNG를 540px 폭 WebP로 변환해 `images/11.webp`로 저장
+1. `downloads/`의 쇼츠 커버 PNG를 540px 폭 WebP로 변환해 `images/12.webp`로 저장
 2. `data/items.js` 배열 맨 앞에 새 객체를 추가하고 `no`·`title`·`date`·`meta`·`summary`·`cover`·`groups`를 채움
    - `kind: "coupang"` → 쿠팡 파트너스 단축링크 (`https://link.coupang.com/...`), 버튼 `쿠팡에서 바로 보기 ↗`, `rel="nofollow sponsored noopener"`
    - `kind: "official"` → 공식몰·공식 스토어 링크(제휴 아님), 버튼 `공식몰에서 보기 ↗`, 태그 `제휴 아님`
@@ -29,7 +29,7 @@
 
 ## 쿠팡 파트너스 링크 교체 메모
 
-9호(AI 노트북 4종)·10호(AI 안경 3종)와 5호의 삼성 AI안경, 8호의 전기자전거 4종은 쿠팡 파트너스 로그인 차단(403) 또는 쿠팡 미판매로 단축링크가 없어 공식몰 링크(제휴 아님)로 연결합니다. 단축링크가 발급되면 `data/items.js`의 해당 항목 `url`을 `https://link.coupang.com/...`로 바꾸고 `kind`를 `"coupang"`으로 고치면 버튼 문구·태그·`rel` 속성이 자동으로 제휴용으로 바뀝니다.
+9호(AI 노트북 4종)·10호(AI 안경 3종)·11호(AI 회의록 녹음기 3종)와 5호의 삼성 AI안경, 8호의 전기자전거 4종은 쿠팡 파트너스 로그인 차단(403) 또는 쿠팡 미판매로 단축링크가 없어 공식몰 링크(제휴 아님)로 연결합니다. 단축링크가 발급되면 `data/items.js`의 해당 항목 `url`을 `https://link.coupang.com/...`로 바꾸고 `kind`를 `"coupang"`으로 고치면 버튼 문구·태그·`rel` 속성이 자동으로 제휴용으로 바뀝니다.
 
 ## 고지
 
