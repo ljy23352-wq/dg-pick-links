@@ -84,6 +84,23 @@ a { color: inherit; }
   font-size: 13px;
   color: var(--muted);
 }
+.hero .news-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 14px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: var(--blue);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: -0.2px;
+  text-decoration: none;
+  box-shadow: var(--shadow-blue);
+  -webkit-tap-highlight-color: transparent;
+}
+.hero .news-link:active { background: var(--blue-deep); }
 
 /* ---------- 쿠팡 파트너스 고지 ---------- */
 .notice {
